@@ -1,6 +1,7 @@
+# cmd: Get-Content input.txt -Encoding UTF8 | Select-Object -Unique | Set-Content output.txt -Encoding UTF8
 # Tên file đầu vào và đầu ra
-input_file = 'a.txt'
-output_file = 'b.txt'
+input_file = 'input.txt'
+output_file = 'output.txt'
 
 def remove_duplicates():
     try:
